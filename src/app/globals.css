@@ -7,9 +7,25 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
-  --font-heading: var(--font-sans);
+  --font-sans: var(--font-outfit), "Helvetica Neue", Helvetica, Arial,
+    sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-heading: var(--font-outfit), "Helvetica Neue", Helvetica, Arial,
+    sans-serif;
+  --font-serif: var(--font-bree), Georgia, serif;
+  --font-script: var(--font-allura), cursive;
+  --font-roboto: var(--font-roboto-flex), sans-serif;
+
+  --color-brand-cyan: #88d4ef;
+  --color-brand-cyan-soft: #8bd4ef;
+  --color-brand-cyan-light: #b9e5f4;
+  --color-brand-red: #e02b20;
+  --color-brand-blue-dark: #0a0a3a;
+  --color-nav-overlay: rgba(1, 0, 35, 0.62);
+  --color-bg-soft: #f2f7f8;
+  --color-dark-band: #3a3a3a;
+  --color-dark-footer: #1f2530;
+
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -49,72 +65,72 @@
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  --background: #ffffff;
+  --foreground: #1a1a1a;
+  --card: #ffffff;
+  --card-foreground: #1a1a1a;
+  --popover: #ffffff;
+  --popover-foreground: #1a1a1a;
+  --primary: #88d4ef;
+  --primary-foreground: #0a0a3a;
+  --secondary: #f2f7f8;
+  --secondary-foreground: #1a1a1a;
+  --muted: #f2f7f8;
+  --muted-foreground: #6b7280;
+  --accent: #88d4ef;
+  --accent-foreground: #0a0a3a;
+  --destructive: #e02b20;
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --ring: #88d4ef;
+  --chart-1: #88d4ef;
+  --chart-2: #0a0a3a;
+  --chart-3: #e02b20;
+  --chart-4: #3a3a3a;
+  --chart-5: #f2f7f8;
+  --radius: 0.5rem;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #1a1a1a;
+  --sidebar-primary: #88d4ef;
+  --sidebar-primary-foreground: #0a0a3a;
+  --sidebar-accent: #f2f7f8;
+  --sidebar-accent-foreground: #1a1a1a;
+  --sidebar-border: #e5e7eb;
+  --sidebar-ring: #88d4ef;
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  --background: #0f1419;
+  --foreground: #fafafa;
+  --card: #1a1f26;
+  --card-foreground: #fafafa;
+  --popover: #1a1f26;
+  --popover-foreground: #fafafa;
+  --primary: #88d4ef;
+  --primary-foreground: #0a0a3a;
+  --secondary: #2a2f36;
+  --secondary-foreground: #fafafa;
+  --muted: #2a2f36;
+  --muted-foreground: #9ca3af;
+  --accent: #88d4ef;
+  --accent-foreground: #0a0a3a;
+  --destructive: #e02b20;
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.15);
+  --ring: #88d4ef;
+  --chart-1: #88d4ef;
+  --chart-2: #0a0a3a;
+  --chart-3: #e02b20;
+  --chart-4: #3a3a3a;
+  --chart-5: #f2f7f8;
+  --sidebar: #1a1f26;
+  --sidebar-foreground: #fafafa;
+  --sidebar-primary: #88d4ef;
+  --sidebar-primary-foreground: #0a0a3a;
+  --sidebar-accent: #2a2f36;
+  --sidebar-accent-foreground: #fafafa;
+  --sidebar-border: rgba(255, 255, 255, 0.1);
+  --sidebar-ring: #88d4ef;
 }
 
 @layer base {
@@ -123,8 +139,47 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-family: var(--font-sans);
   }
   html {
     @apply font-sans;
   }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+/* Divi-ish wavy divider used at the bottom of hero & welcome banner */
+.wavy-divider-bottom {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 90px;
+  pointer-events: none;
+}
+
+/* Subtle card hover */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Image zoom on hover inside rounded containers */
+.img-zoom {
+  overflow: hidden;
+}
+.img-zoom img {
+  transition: transform 0.5s ease;
+}
+.img-zoom:hover img {
+  transform: scale(1.05);
 }
