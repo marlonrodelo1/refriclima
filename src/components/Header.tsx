@@ -14,27 +14,28 @@ type NavLink = {
 };
 
 const links: NavLink[] = [
-  { label: "Inicio", href: "#inicio" },
-  { label: "Nosotros", href: "#nosotros" },
+  { label: "Inicio", href: "/" },
+  { label: "Nosotros", href: "/#nosotros" },
   {
     label: "Servicios",
-    href: "#servicios",
+    href: "/#servicios",
     children: [
-      { label: "Climatización", href: "#servicios" },
-      { label: "Refrigeración", href: "#servicios" },
-      { label: "Electrodomésticos", href: "#servicios" },
+      { label: "Refrigeración", href: "/refrigeracion" },
+      { label: "Climatización", href: "/climatizacion" },
+      { label: "Electrodomésticos", href: "/electrodomesticos" },
     ],
   },
-  { label: "Contacto", href: "#contacto" },
+  { label: "Contacto", href: "/#contactar" },
   {
     label: "Legal",
-    href: "#legal",
+    href: "#",
     children: [
-      { label: "Aviso legal", href: "#legal" },
-      { label: "Política de privacidad", href: "#legal" },
+      { label: "Política de Privacidad", href: "/politica-de-privacidad" },
+      { label: "Política de cookies (UE)", href: "/politica-de-cookies-ue" },
+      { label: "Aviso Legal", href: "/aviso-legal" },
     ],
   },
-  { label: "Mapa del Sitio", href: "#legal" },
+  { label: "Mapa del Sitio", href: "/mapa-del-sitio" },
 ];
 
 export function Header() {

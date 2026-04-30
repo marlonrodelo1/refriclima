@@ -5,7 +5,7 @@ import { MapPinIcon, ClockIcon, PhoneIcon, MailIcon } from "@/components/icons";
 export function Footer() {
   return (
     <>
-      <section id="contacto" className="relative overflow-hidden bg-neutral-900 text-white">
+      <section id="contactar" className="relative overflow-hidden bg-neutral-900 text-white">
         <Image
           src="/images/worker-with-burner-repairs-cooling-system-2023-11-27-05-13-06-utc-scaled.webp"
           alt=""
@@ -55,13 +55,13 @@ export function Footer() {
             <p className="mb-1 text-[13px] uppercase tracking-wide text-white/70">
               Legal
             </p>
-            <Link href="#legal" className="hover:text-[#88d4ef]">
+            <Link href="/politica-de-privacidad" className="hover:text-[#88d4ef]">
               Política de Privacidad
             </Link>
-            <Link href="#legal" className="hover:text-[#88d4ef]">
+            <Link href="/aviso-legal" className="hover:text-[#88d4ef]">
               Aviso legal
             </Link>
-            <Link href="#legal" className="hover:text-[#88d4ef]">
+            <Link href="/mapa-del-sitio" className="hover:text-[#88d4ef]">
               Mapa del sitio
             </Link>
           </div>
@@ -93,8 +93,8 @@ export function Footer() {
               />
               634 330 740
             </a>
-            <a
-              href="mailto:info@electrorefriclima.com"
+            <Link
+              href="/#contactar"
               className="inline-flex items-center gap-2 text-sm font-medium hover:text-[#0a0a3a]"
             >
               <Image
@@ -105,7 +105,7 @@ export function Footer() {
                 className="h-6 w-6"
               />
               Contacto
-            </a>
+            </Link>
           </div>
           <div className="flex items-center gap-3">
             <Image
