@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export function WelcomeBanner() {
   return (
-    <section className="relative bg-[#8bd4ef] text-white">
+    <section id="nosotros" className="relative bg-[#8bd4ef] text-white">
       <Image
         src="/images/home-appliances-household-kitchen-technics-in-app-2023-11-27-04-55-37-utc-scaled.webp"
         alt=""

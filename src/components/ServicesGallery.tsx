@@ -66,7 +66,7 @@ export function ServicesGallery() {
 
   return (
     <>
-      <section className="bg-white pt-16 md:pt-20">
+      <section id="servicios" className="bg-white pt-16 md:pt-20">
         <div className="mx-auto max-w-[1180px] px-4">
           <div className="flex flex-col items-center gap-10 lg:flex-row lg:items-start">
             <div className="w-full max-w-[520px]">

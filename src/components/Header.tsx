@@ -5,21 +5,36 @@ import Image from "next/image";
 import Link from "next/link";
 import { ChevronDownIcon, SearchIcon, MenuIcon } from "@/components/icons";
 
-const links = [
-  { label: "Inicio", href: "#" },
+type ChildLink = { label: string; href: string };
+
+type NavLink = {
+  label: string;
+  href: string;
+  children?: ChildLink[];
+};
+
+const links: NavLink[] = [
+  { label: "Inicio", href: "#inicio" },
   { label: "Nosotros", href: "#nosotros" },
   {
     label: "Servicios",
     href: "#servicios",
-    children: ["Climatización", "Refrigeración", "Electrodomésticos"],
+    children: [
+      { label: "Climatización", href: "#servicios" },
+      { label: "Refrigeración", href: "#servicios" },
+      { label: "Electrodomésticos", href: "#servicios" },
+    ],
   },
   { label: "Contacto", href: "#contacto" },
   {
     label: "Legal",
     href: "#legal",
-    children: ["Aviso legal", "Política de privacidad"],
+    children: [
+      { label: "Aviso legal", href: "#legal" },
+      { label: "Política de privacidad", href: "#legal" },
+    ],
   },
-  { label: "Mapa del Sitio", href: "#mapa" },
+  { label: "Mapa del Sitio", href: "#legal" },
 ];
 
 export function Header() {
@@ -67,11 +82,11 @@ export function Header() {
                 <div className="pointer-events-none absolute left-0 top-full mt-2 w-52 translate-y-1 rounded-md border border-white/10 bg-[#0a0a3a] p-2 opacity-0 shadow-xl transition-all group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:opacity-100">
                   {l.children.map((c) => (
                     <Link
-                      key={c}
-                      href="#"
+                      key={c.label}
+                      href={c.href}
                       className="block rounded px-3 py-2 text-xs text-white/80 hover:bg-white/10 hover:text-white"
                     >
-                      {c}
+                      {c.label}
                     </Link>
                   ))}
                 </div>

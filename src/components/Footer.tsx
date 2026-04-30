@@ -5,7 +5,7 @@ import { MapPinIcon, ClockIcon, PhoneIcon, MailIcon } from "@/components/icons";
 export function Footer() {
   return (
     <>
-      <section className="relative overflow-hidden bg-neutral-900 text-white">
+      <section id="contacto" className="relative overflow-hidden bg-neutral-900 text-white">
         <Image
           src="/images/worker-with-burner-repairs-cooling-system-2023-11-27-05-13-06-utc-scaled.webp"
           alt=""
@@ -68,7 +68,7 @@ export function Footer() {
         </div>
       </section>
 
-      <section className="bg-white py-10">
+      <section id="legal" className="bg-white py-10">
         <div className="mx-auto flex max-w-[1180px] flex-col items-center justify-between gap-6 px-4 md:flex-row">
           <div className="flex items-center gap-4">
             <Image

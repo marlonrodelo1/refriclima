@@ -3,6 +3,7 @@ import Image from "next/image";
 export function HeroSection() {
   return (
     <section
+      id="inicio"
       className="relative overflow-hidden"
       style={{
         backgroundImage:
