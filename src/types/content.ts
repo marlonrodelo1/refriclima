@@ -15,14 +15,6 @@ export interface Feature {
   iconName: "facebook" | "certificate" | "bookmark" | "location";
 }
 
-export interface BlogPost {
-  title: string;
-  date: string;
-  excerpt: string;
-  image: string;
-  href: string;
-}
-
 export interface GalleryImage {
   src: string;
   alt: string;
