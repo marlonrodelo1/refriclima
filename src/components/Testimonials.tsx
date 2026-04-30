@@ -64,7 +64,7 @@ export function Testimonials() {
             className="h-10 w-auto object-contain"
           />
           <a
-            href="#"
+            href="#contacto"
             className="inline-flex items-center justify-center rounded-md border-2 border-[#88d4ef] px-6 py-3 text-[15px] font-semibold uppercase tracking-wide text-[#0a0a3a] transition-colors hover:bg-[#88d4ef] hover:text-white"
           >
             Déjanos tu reseña en ELECTROREFRICLIMA

@@ -9,7 +9,7 @@ const posts: BlogPost[] = [
     excerpt:
       "Servicio Técnico Grundig Tenerife — Profesionalidad y confianza. En Electrorefriclima ofrecemos un Servicio Técnico Grundig Tenerife especializado en...",
     image: "/images/images-3.png",
-    href: "#",
+    href: "#contacto",
   },
   {
     title:
@@ -18,7 +18,7 @@ const posts: BlogPost[] = [
     excerpt:
       "Servicio Técnico Firstline Tenerife — Profesionalidad y confianza. En Electrorefriclima ofrecemos un Servicio Técnico Firstline Tenerife...",
     image: "/images/servicio-tecnico-firstline-madrid-400x177.png",
-    href: "#",
+    href: "#contacto",
   },
   {
     title:
@@ -27,7 +27,7 @@ const posts: BlogPost[] = [
     excerpt:
       "Servicio Técnico Delonghi Tenerife — Profesionalidad y confianza. En Electrorefriclima ofrecemos un Servicio Técnico Delonghi Tenerife especializado...",
     image: "/images/servicio-tecnico-delonghi-madrid-400x177.png",
-    href: "#",
+    href: "#contacto",
   },
   {
     title:
@@ -36,7 +36,7 @@ const posts: BlogPost[] = [
     excerpt:
       "Servicio Técnico Cointra Tenerife — Profesionalidad y confianza. En Electrorefriclima ofrecemos un Servicio Técnico Cointra Tenerife especializado en...",
     image: "/images/es-guias-cointra-calentadores-825x293.png-400x250.webp",
-    href: "#",
+    href: "#contacto",
   },
   {
     title:
@@ -46,7 +46,7 @@ const posts: BlogPost[] = [
       "Servicio Técnico General Electric Tenerife — Profesionalidad y confianza. En Electrorefriclima ofrecemos un Servicio Técnico General Electric ...",
     image:
       "/images/servicio-tecnico-general-electric-tenerife-535x160-1-400x160.jpg",
-    href: "#",
+    href: "#contacto",
   },
   {
     title:
@@ -55,7 +55,7 @@ const posts: BlogPost[] = [
     excerpt:
       "Servicio Técnico Dyson Tenerife — Profesionalidad y confianza. En Electrorefriclima ofrecemos un Servicio Técnico Dyson Tenerife especializado en la...",
     image: "/images/images-1.png",
-    href: "#",
+    href: "#contacto",
   },
   {
     title:
@@ -64,7 +64,7 @@ const posts: BlogPost[] = [
     excerpt:
       "Servicio Técnico daitsu Tenerife — Profesionalidad y confianza. En Electrorefriclima ofrecemos un Servicio Técnico daitsu Tenerife especializado en...",
     image: "/images/daitsu-400x250.png",
-    href: "#",
+    href: "#contacto",
   },
   {
     title:
@@ -73,7 +73,7 @@ const posts: BlogPost[] = [
     excerpt:
       "Servicio Técnico Fujitsu Tenerife — Profesionalidad y confianza. En Electrorefriclima ofrecemos un Servicio Técnico Fujitsu Tenerife especializado en...",
     image: "/images/images-2.png",
-    href: "#",
+    href: "#contacto",
   },
   {
     title:
@@ -82,7 +82,7 @@ const posts: BlogPost[] = [
     excerpt:
       "Servicio Técnico Denver Tenerife — Profesionalidad y confianza. En Electrorefriclima ofrecemos un Servicio Técnico Denver Tenerife especializado en...",
     image: "/images/SER_TEC-400x250.jpg",
-    href: "#",
+    href: "#contacto",
   },
   {
     title:
@@ -91,7 +91,7 @@ const posts: BlogPost[] = [
     excerpt:
       "Servicio Técnico Daikin Tenerife — Profesionalidad y confianza. En Electrorefriclima ofrecemos un Servicio Técnico Daikin Tenerife especializado en...",
     image: "/images/af2ef6a0e2c9c528b09655df79f3b312_XL-400x250.jpg",
-    href: "#",
+    href: "#contacto",
   },
 ];
 
@@ -120,9 +120,10 @@ export function BlogSection() {
 
         <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
           {posts.map((p) => (
-            <article
+            <a
               key={p.title}
-              className="hover-lift group flex flex-col overflow-hidden rounded-xl bg-white shadow-[0_4px_16px_rgba(0,0,0,0.06)] ring-1 ring-black/5"
+              href={p.href}
+              className="hover-lift group flex flex-col overflow-hidden rounded-xl bg-white shadow-[0_4px_16px_rgba(0,0,0,0.06)] ring-1 ring-black/5 cursor-pointer"
             >
               <div className="img-zoom relative aspect-[16/10] bg-neutral-100">
                 <Image
@@ -144,13 +145,13 @@ export function BlogSection() {
                   {p.excerpt}
                 </p>
               </div>
-            </article>
+            </a>
           ))}
         </div>
 
         <div className="mt-12 flex justify-center">
           <a
-            href="#"
+            href="#contacto"
             className="inline-flex items-center rounded-md border-2 border-[#88d4ef] px-5 py-2 text-sm uppercase tracking-wide text-neutral-700 transition-colors hover:bg-[#88d4ef] hover:text-[#0a0a3a]"
           >
             « Entradas más antiguas

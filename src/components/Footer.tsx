@@ -55,13 +55,13 @@ export function Footer() {
             <p className="mb-1 text-[13px] uppercase tracking-wide text-white/70">
               Legal
             </p>
-            <Link href="#" className="hover:text-[#88d4ef]">
+            <Link href="#legal" className="hover:text-[#88d4ef]">
               Política de Privacidad
             </Link>
-            <Link href="#" className="hover:text-[#88d4ef]">
+            <Link href="#legal" className="hover:text-[#88d4ef]">
               Aviso legal
             </Link>
-            <Link href="#" className="hover:text-[#88d4ef]">
+            <Link href="#legal" className="hover:text-[#88d4ef]">
               Mapa del sitio
             </Link>
           </div>
